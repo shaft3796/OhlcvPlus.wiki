@@ -1,8 +1,7 @@
-[MkUtils](https://github.com/Shaft-3796/EZXT/wiki/MkUtils)
 <details>
-<summary></summary>
+<summary>MkUtils</summary>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[ MkUtils 📌](https://github.com/Shaft-3796/EZXT/wiki/MkUtils#name="mkutils)  
+[MkUtils page](https://github.com/Shaft-3796/EZXT/wiki/MkUtils)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[ MkUtils 📌](https://github.com/Shaft-3796/EZXT/wiki/MkUtils#name="mkutils)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[ back 📍](https://github.com/Shaft-3796/EZXT/wiki/MkUtils#name="back)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[ code 📍](https://github.com/Shaft-3796/EZXT/wiki/MkUtils#name="code)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[ expander 📍](https://github.com/Shaft-3796/EZXT/wiki/MkUtils#name="expander)  
@@ -17,10 +16,9 @@
 
 </details>
 
-[Function](https://github.com/Shaft-3796/EZXT/wiki/Function)
 <details>
-<summary></summary>
+<summary>Function</summary>
 
-
+[Function page](https://github.com/Shaft-3796/EZXT/wiki/Function)
 
 </details>
