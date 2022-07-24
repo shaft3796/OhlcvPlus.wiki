@@ -1,1 +1,1 @@
-[[ Home | Home#wiki-structure- ]]
+[[ Home | Home_Fr#features ]]
