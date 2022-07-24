@@ -29,7 +29,7 @@ Voici la liste des principales fonctionnalités d'EZXT
 
 #### Internationalisation 🌍
 
-Même si le code et ses commentaires sont écrits en anglais, je veux que la documentation d'EZXT soit aussi complètement rédigée en français, c'est pour cela que toutes les pages ont leur équivalent en anglais et en français, vous trouverez un lien dans les premières lignes de chaque page pour vous rediriger vers l'autre langage. Chaque page à l'exception de celle-ci est suivie par le suffixe En ou Fr.
+Même si le code et ses commentaires sont écrits en anglais, je veux que la documentation d'EZXT soit aussi complètement rédigée en français, c'est pour cela que toutes les pages ont leur équivalent en anglais et en français, vous trouverez un lien dans les premières lignes de chaque page pour vous rediriger vers l'autre langage. Chaque page est suivie par le suffixe En ou Fr.
 
 #### Sommaire 📃
 
