@@ -2,7 +2,7 @@
 
 <summary> Home </summary>
 
-- Title1
-- Title2
+    Title1
+    Title2
 
 </details>
