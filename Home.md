@@ -2,6 +2,8 @@
 
 <img heigh=auto width=20% src="https://github.com/Shaft-3796/Shaft-Crypto-Suit/blob/main/src/Ezxt.png">
 
+[French page](https://github.com/Shaft-3796/EZXT/wiki/Home_Fr)
+
 ## What is EZXT ❔
 
 [CCXT](https://github.com/ccxt/ccxt) is an awesome library allowing you to interact with a lot of crypto exchanges by trying to unify their APIs.  
