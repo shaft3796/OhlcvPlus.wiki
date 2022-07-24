@@ -1,2 +1,2 @@
-[Home page](Home)
-[Home -> features](https://github.com/Shaft-3796/EZXT/wiki#features)
+[Home page](Home)  
+<a style="text-decoration:none" HREF="google.com"> Google</a>
