@@ -17,12 +17,12 @@ Voici la liste des principales fonctionnalités d'EZXT
 
 - EZXT fait en sorte que la taille de vos positions concorde avec la précision du marché et le montant minimum des ordres.
 - EZXT vous fournit un gestionnaire de donnés qui vous permet de :
-- - Télécharger des donnée de marché très rapidement avec du multithreading (dans le respect des rate limit des APIs).
-- - - e. g. Plus de 1'000'000 de bougies en moins de 20 secondes sur FTX.
-- - Sauvegarder vos données fraîchement téléchargées sous forme de fichier CSV.
-- - Charger vos données à partir de vos fichiers CSV.
-- - Télécharger des donnée, les sauvegarder et les mettre à jour avec les dernières bougies à chaque fois que vous chargez vos données.
-- - Faire tout ce qui est ci-dessus en une seul méthode et automatiquement !
+  - Télécharger des donnée de marché très rapidement avec du multithreading (dans le respect des rate limit des APIs).
+    - e. g. Plus de 1'000'000 de bougies en moins de 20 secondes sur FTX.
+  - Sauvegarder vos données fraîchement téléchargées sous forme de fichier CSV.
+  - Charger vos données à partir de vos fichiers CSV.
+  - Télécharger des donnée, les sauvegarder et les mettre à jour avec les dernières bougies à chaque fois que vous chargez vos données.
+  - Faire tout ce qui est ci-dessus en une seul méthode et automatiquement !
 - Accédez au client original de CCXT instancié par EZXT pour utiliser toutes les fonctionnalités de CCXT qui ne sont pas implémentés par EZXT
 
 ## Structure du Wiki 🧱
@@ -34,9 +34,9 @@ Même si le code et ses commentaires sont écrits en anglais, je veux que la doc
 #### Sommaire 📃
 
 - Home/Home_Fr
-- - Page d'accueil du wiki.
+  - Page d'accueil du wiki.
 - Doc_En/Doc_Fr
-- - La doc d'EZXT contient quelques exemples et une documentation détaillée des classes et fonctions de la bibliothèque.
+  - La doc d'EZXT contient quelques exemples et une documentation détaillée des classes et fonctions de la bibliothèque.
 - Tutorial_En/Tutorial_Fr
-- - Contient quelques tutoriels notamment un guide pas à pas pour commencer à utiliser EZXT.
+  - Contient quelques tutoriels notamment un guide pas à pas pour commencer à utiliser EZXT.
 
