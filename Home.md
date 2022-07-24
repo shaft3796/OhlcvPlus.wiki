@@ -11,7 +11,7 @@ With this CCXT wrapper I want to go further in the simplification to allow devel
 By using EZXT, you will access to a set of simplified methods but also new features as detailed in the section below.
 The most important thing to know it's that use EZXT doesn't prevent you to use CCXT as provided.
 
-## Features 🖇️
+## Features 📋
 
 Here is a list of some EZXT major features
 
