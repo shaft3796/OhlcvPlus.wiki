@@ -23,12 +23,13 @@ Here is a list of some EZXT major features
 - - You can load your market data from your csv file
 - - You can download market data, save it as a file and update your file with new candles every time you load your data.
 - - Everything listed above in only **one** method automatically 
+- Access to the original CCXT client instanced by EZXT to use all CCXT features not implemented in EZXT
 
 ## Wiki structure 🧱
 
 #### Internationalization 🌍
 
-Even if the code and its comments are written in English, I want the EZXT doc to be also fully written in French, this is why all pages of this wiki will have their equivalent in french, you will find a link in the front lines of each page to redirect you to the other language. Each page (expect this one) are followed with the prefix En or Fr.
+Even if the code and its comments are written in English, I want the EZXT doc to be also fully written in French, this is why all pages of this wiki will have their equivalent in french, you will find a link in the front lines of each page to redirect you to the other language. Each page (expect this one) are followed with the suffix En or Fr.
 
 #### Summary 📃
 
