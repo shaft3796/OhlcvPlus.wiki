@@ -11,7 +11,7 @@ Avec ce wrapper de CCXT je veux aller plus loin dans la simplification pour perm
 En utilisant EZXT, vous aurez accès à une suite de méthodes simplifiées, mais aussi de nouvelles fonctionnalités détaillées dans la section ci-dessous.  
 Le plus important à savoir est qu'EZXT ne vous empêche pas d'accéder au client original de CCXT ce qui vous permet ainsi de ne pas être limité par la bibliothèque.
 
-## Fonctionnalités 🖇️
+## Fonctionnalités 📋
 
 Voici la liste des principales fonctionnalités d'EZXT
 
